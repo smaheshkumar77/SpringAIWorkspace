@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: mcp-server
+  ai:
+    mcp:
+      server:
+        name: "My Spring Boot MCP Server"
+        version: "1.0.0"
+        # SSE endpoint (required for remote/HTTP transport)
+        sse-message-endpoint: /mcp/messages
+
+# Custom API key for securing the server
+mcp:
+  security:
+# api-key: "your-secret-api-key-here"
+    api-key: ${MCP_API_KEY} # export MCP_API_KEY=fe45d985193c9b871ae08c4f32907ab8c048511e37440be772c16d83da941d72

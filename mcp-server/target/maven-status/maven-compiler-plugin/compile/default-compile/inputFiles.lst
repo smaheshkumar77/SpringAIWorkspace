@@ -1,0 +1,8 @@
+/workspaces/SpringAIWorkspace/mcp-server/src/main/java/com/example/mcp/McpServerApplication.java
+/workspaces/SpringAIWorkspace/mcp-server/src/main/java/com/example/mcp/config/McpConfig.java
+/workspaces/SpringAIWorkspace/mcp-server/src/main/java/com/example/mcp/config/SecurityConfig.java
+/workspaces/SpringAIWorkspace/mcp-server/src/main/java/com/example/mcp/model/McpRequest.java
+/workspaces/SpringAIWorkspace/mcp-server/src/main/java/com/example/mcp/model/McpResponse.java
+/workspaces/SpringAIWorkspace/mcp-server/src/main/java/com/example/mcp/tools/MathTools.java
+/workspaces/SpringAIWorkspace/mcp-server/src/main/java/com/example/mcp/tools/McpToolsController.java
+/workspaces/SpringAIWorkspace/mcp-server/src/main/java/com/example/mcp/tools/WeatherTools.java
